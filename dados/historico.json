@@ -40,8 +40,8 @@
     },
     "desde": "2023-02-04",
     "lacunaEm": null,
-    "lidoEm": "2026-12-22T16:25:23.277Z",
-    "tentativaEm": "2026-12-22T16:25:23.277Z",
+    "lidoEm": "2026-12-23T11:05:53.222Z",
+    "tentativaEm": "2026-12-23T11:05:53.222Z",
     "erro": null
   },
   "alexembaixo": {
@@ -89,8 +89,8 @@
     },
     "desde": "2026-12-05",
     "lacunaEm": null,
-    "lidoEm": "2026-12-22T16:25:33.638Z",
-    "tentativaEm": "2026-12-22T16:25:33.638Z",
+    "lidoEm": "2026-12-23T11:06:03.509Z",
+    "tentativaEm": "2026-12-23T11:06:03.509Z",
     "erro": null
   },
   "leozinos": {
@@ -138,8 +138,8 @@
     },
     "desde": "2026-09-29",
     "lacunaEm": null,
-    "lidoEm": "2026-12-22T16:25:43.879Z",
-    "tentativaEm": "2026-12-22T16:25:43.879Z",
+    "lidoEm": "2026-12-23T11:06:13.617Z",
+    "tentativaEm": "2026-12-23T11:06:13.617Z",
     "erro": null
   },
   "daniels3110": {
@@ -183,12 +183,20 @@
       "letterboxd-watch-1485962576": {
         "titulo": "Here the Whole Time",
         "data": "2026-09-06"
+      },
+      "letterboxd-watch-1647654472": {
+        "titulo": "Avengers: Doomsday",
+        "data": "2026-12-22"
+      },
+      "letterboxd-watch-1647043265": {
+        "titulo": "Dune: Part Three",
+        "data": "2026-12-22"
       }
     },
     "desde": "2026-09-06",
     "lacunaEm": null,
-    "lidoEm": "2026-12-22T16:25:54.206Z",
-    "tentativaEm": "2026-12-22T16:25:54.206Z",
+    "lidoEm": "2026-12-23T11:06:23.770Z",
+    "tentativaEm": "2026-12-23T11:06:23.770Z",
     "erro": null
   }
 }
