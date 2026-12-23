@@ -2,9 +2,9 @@
   "ano": 2027,
   "intervaloHoras": 6,
   "jogadores": [
-    { "nome": "um_jota", "usuario": "um_jota" },
-    { "nome": "alexembaixo", "usuario": "alexembaixo" },
-    { "nome": "leozinos", "usuario": "leozinos" },
-    { "nome": "daniels3110", "usuario": "daniels3110" }
+    { "nome": "Jota", "usuario": "um_jota" },
+    { "nome": "Alex", "usuario": "alexembaixo" },
+    { "nome": "Leo", "usuario": "leozinos" },
+    { "nome": "Dani", "usuario": "daniels3110" }
   ]
 }
