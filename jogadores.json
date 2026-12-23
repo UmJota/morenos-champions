@@ -1,0 +1,10 @@
+{
+  "ano": 2027,
+  "intervaloHoras": 6,
+  "jogadores": [
+    { "nome": "um_jota", "usuario": "um_jota" },
+    { "nome": "alexembaixo", "usuario": "alexembaixo" },
+    { "nome": "leozinos", "usuario": "leozinos" },
+    { "nome": "daniels3110", "usuario": "daniels3110" }
+  ]
+}

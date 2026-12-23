@@ -1,0 +1,6 @@
+{
+  "name": "placar-letterboxd",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node servidor.js", "test": "node --test" }
+}
