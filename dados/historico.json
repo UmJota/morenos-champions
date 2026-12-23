@@ -40,8 +40,8 @@
     },
     "desde": "2023-02-04",
     "lacunaEm": null,
-    "lidoEm": "2026-12-23T11:05:53.222Z",
-    "tentativaEm": "2026-12-23T11:05:53.222Z",
+    "lidoEm": "2026-12-23T19:10:53.095Z",
+    "tentativaEm": "2026-12-23T19:10:53.095Z",
     "erro": null
   },
   "alexembaixo": {
@@ -85,12 +85,20 @@
       "letterboxd-watch-1616123952": {
         "titulo": "The Hunger Games: Catching Fire",
         "data": "2026-12-05"
+      },
+      "letterboxd-review-1648632432": {
+        "titulo": "Avengers: Doomsday",
+        "data": "2026-12-23"
+      },
+      "letterboxd-review-1648623722": {
+        "titulo": "Dune: Part Three",
+        "data": "2026-12-23"
       }
     },
     "desde": "2026-12-05",
     "lacunaEm": null,
-    "lidoEm": "2026-12-23T11:06:03.509Z",
-    "tentativaEm": "2026-12-23T11:06:03.509Z",
+    "lidoEm": "2026-12-23T19:11:03.411Z",
+    "tentativaEm": "2026-12-23T19:11:03.411Z",
     "erro": null
   },
   "leozinos": {
@@ -138,8 +146,8 @@
     },
     "desde": "2026-09-29",
     "lacunaEm": null,
-    "lidoEm": "2026-12-23T11:06:13.617Z",
-    "tentativaEm": "2026-12-23T11:06:13.617Z",
+    "lidoEm": "2026-12-23T19:11:13.499Z",
+    "tentativaEm": "2026-12-23T19:11:13.499Z",
     "erro": null
   },
   "daniels3110": {
@@ -195,8 +203,8 @@
     },
     "desde": "2026-09-06",
     "lacunaEm": null,
-    "lidoEm": "2026-12-23T11:06:23.770Z",
-    "tentativaEm": "2026-12-23T11:06:23.770Z",
+    "lidoEm": "2026-12-23T19:11:23.702Z",
+    "tentativaEm": "2026-12-23T19:11:23.702Z",
     "erro": null
   }
 }
