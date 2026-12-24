@@ -40,8 +40,8 @@
     },
     "desde": "2023-02-04",
     "lacunaEm": null,
-    "lidoEm": "2026-12-24T06:27:09.380Z",
-    "tentativaEm": "2026-12-24T06:27:09.380Z",
+    "lidoEm": "2026-12-24T18:59:42.462Z",
+    "tentativaEm": "2026-12-24T18:59:42.462Z",
     "erro": null
   },
   "alexembaixo": {
@@ -97,8 +97,8 @@
     },
     "desde": "2026-12-05",
     "lacunaEm": null,
-    "lidoEm": "2026-12-24T06:27:19.538Z",
-    "tentativaEm": "2026-12-24T06:27:19.538Z",
+    "lidoEm": "2026-12-24T18:59:52.690Z",
+    "tentativaEm": "2026-12-24T18:59:52.690Z",
     "erro": null
   },
   "leozinos": {
@@ -142,12 +142,16 @@
       "letterboxd-review-1516076712": {
         "titulo": "The Battle of Chile: Part I",
         "data": "2026-09-29"
+      },
+      "letterboxd-review-1650807323": {
+        "titulo": "Avengers: Doomsday",
+        "data": "2026-12-22"
       }
     },
     "desde": "2026-09-29",
     "lacunaEm": null,
-    "lidoEm": "2026-12-24T06:27:29.614Z",
-    "tentativaEm": "2026-12-24T06:27:29.614Z",
+    "lidoEm": "2026-12-24T19:00:02.779Z",
+    "tentativaEm": "2026-12-24T19:00:02.779Z",
     "erro": null
   },
   "daniels3110": {
@@ -203,8 +207,8 @@
     },
     "desde": "2026-09-06",
     "lacunaEm": null,
-    "lidoEm": "2026-12-24T06:27:39.723Z",
-    "tentativaEm": "2026-12-24T06:27:39.723Z",
+    "lidoEm": "2026-12-24T19:00:12.910Z",
+    "tentativaEm": "2026-12-24T19:00:12.910Z",
     "erro": null
   }
 }
