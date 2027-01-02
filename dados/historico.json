@@ -36,12 +36,16 @@
       "letterboxd-watch-349059620": {
         "titulo": "Beetlejuice",
         "data": "2023-02-04"
+      },
+      "letterboxd-review-1673001290": {
+        "titulo": "Twilight",
+        "data": "2027-01-01"
       }
     },
     "desde": "2023-02-04",
     "lacunaEm": null,
-    "lidoEm": "2027-01-01T20:09:05.939Z",
-    "tentativaEm": "2027-01-01T20:09:05.939Z",
+    "lidoEm": "2027-01-02T06:50:29.329Z",
+    "tentativaEm": "2027-01-02T06:50:29.329Z",
     "erro": null
   },
   "alexembaixo": {
@@ -97,8 +101,8 @@
     },
     "desde": "2026-12-05",
     "lacunaEm": null,
-    "lidoEm": "2027-01-01T20:09:16.381Z",
-    "tentativaEm": "2027-01-01T20:09:16.381Z",
+    "lidoEm": "2027-01-02T06:50:39.652Z",
+    "tentativaEm": "2027-01-02T06:50:39.652Z",
     "erro": null
   },
   "leozinos": {
@@ -154,8 +158,8 @@
     },
     "desde": "2026-09-29",
     "lacunaEm": null,
-    "lidoEm": "2027-01-01T20:09:26.449Z",
-    "tentativaEm": "2027-01-01T20:09:26.449Z",
+    "lidoEm": "2027-01-02T06:50:49.770Z",
+    "tentativaEm": "2027-01-02T06:50:49.770Z",
     "erro": null
   },
   "daniels3110": {
@@ -211,8 +215,8 @@
     },
     "desde": "2026-09-06",
     "lacunaEm": null,
-    "lidoEm": "2027-01-01T20:09:36.568Z",
-    "tentativaEm": "2027-01-01T20:09:36.568Z",
+    "lidoEm": "2027-01-02T06:50:59.917Z",
+    "tentativaEm": "2027-01-02T06:50:59.917Z",
     "erro": null
   }
 }
